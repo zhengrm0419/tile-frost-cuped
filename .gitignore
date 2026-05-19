@@ -1,0 +1,6 @@
+# Ignore everything except HTML deliverables and an index
+*
+!.gitignore
+!*.html
+!index.html
+!README.md

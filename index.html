@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Tile Frost iOS 老用户 CUPED 分析</title>
+<style>
+  body { font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif; background:#f5f7fa; color:#2c3e50; padding:40px 32px; max-width:720px; margin:0 auto; line-height:1.6; }
+  h1 { font-size:24px; color:#1a5276; border-bottom:3px solid #2e86c1; padding-bottom:10px; }
+  .card { background:white; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.06); padding:20px 24px; margin:16px 0; }
+  .card a { display:inline-block; font-size:16px; font-weight:600; color:#2e86c1; text-decoration:none; }
+  .card a:hover { text-decoration:underline; }
+  .card p { color:#7f8c8d; font-size:13px; margin-top:6px; }
+  .meta { font-size:13px; color:#7f8c8d; margin-top:24px; padding-top:16px; border-top:1px solid #e0e0e0; }
+</style>
+</head>
+<body>
+  <h1>Tile Frost iOS 老用户 CUPED 分析</h1>
+
+  <div class="card">
+    <a href="dashboard.html">📊 Dashboard(交互式)</a>
+    <p>Alpha / Power / MDE / 分桶 4 个滑块联动,实时查看每个指标的 CUPED vs 原始天数对比、R² 排序、MDE 曲线。</p>
+  </div>
+
+  <div class="card">
+    <a href="lookup_table.html">📋 天数查询表</a>
+    <p>按指标分组,每张表 = MDE × 流量分桶矩阵。切换 Alpha / Power 后所有表实时刷新。</p>
+  </div>
+
+  <div class="meta">
+    数据口径:Tile Frost iOS 老用户 · 多日 cohort 入组(2026-04-08 ~ 2026-04-14)· 总入组 5,426 人 · 日均 775 人<br>
+    CUPED:5 个 pre-period 行为协变量(pre_adltv / pre_active_days / pre_session_count / pre_ad_impression_count / pre_level_suc_count)
+  </div>
+</body>
+</html>
